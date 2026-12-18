@@ -1,0 +1,45 @@
+name: Update the Pendulum
+on:
+  schedule:
+    - cron: "17 * * * *"      # every hour at minute 17 UTC: flows
+  workflow_dispatch:
+    inputs:
+      with_mix:
+        description: "Also fetch the generation mix (renewable share)"
+        type: boolean
+        default: true
+permissions:
+  contents: write
+concurrency:
+  group: update
+  cancel-in-progress: false
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 55
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Fetch cross-border physical flows
+        run: python scripts/fetch.py --endpoint cbpf
+      - name: Fetch generation mix (every 3 hours, or on demand)
+        run: |
+          H=$((10#$(date -u +%H)))
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ] && [ "${{ inputs.with_mix }}" = "true" ] || [ $((H % 3)) -eq 0 ]; then
+            sleep 35 && python scripts/fetch.py --endpoint public_power
+          else
+            echo "Mix not due this hour"
+          fi
+      - name: Prepare data, almanac and page
+        run: |
+          python scripts/prep.py
+          python scripts/build.py
+      - name: Commit
+        run: |
+          git config user.name "pendulum-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add data site
+          git diff --cached --quiet || git commit -m "data: update $(date -u +%Y-%m-%dT%H:%MZ)"
+          git push
