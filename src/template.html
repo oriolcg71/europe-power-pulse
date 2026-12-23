@@ -1,6 +1,7 @@
 <!DOCTYPE html>
 <!--
 CHANGELOG
+v5 · 2026-12-23 · live data; all countries with a decade of Junes; English by default.
 v4 · 2026-12-18 (after an independent review by three other AI models)
  - Opens with one country, one average day, two hours: Germany's reversal, shown as a pendulum.
  - Thirteen countries on one shared clock: June 2016 against June 2025.
@@ -252,9 +253,9 @@ en:{loc:'en-GB',kick:'Carta Blanca Labs · measured data',sub:'Same continent. S
  hnote:'Germany, average June day. Each hour is the mean of that hour across the month, from measured physical flows across all its borders. Local time (CEST). Solid marker: June 2025. Hollow marker: June 2016.',
  pout:'sending out',pin:'taking in',pbal:'in balance',axl:'← sends out more than it takes in',axr:'takes in more than it sends out →',
  play:'Play',pause:'Pause',
- c1k:'Chapter 1 · thirteen countries, one clock',c1h:'Germany is not alone: the June swing widened in all {m} countries compared, by more than 1 GW in {n}',
+ c1k:'Chapter 1 · {m} countries, one clock',c1h:'Germany is not alone: the June swing widened in {w} of the {m} countries compared, by more than 1 GW in {n}',
  c1p:'Every row is one country on the same clock as above. The hollow dot is the average June day of 2016, the solid dot that of 2025. Left of the line the country sends out more than it takes in; right of it, the opposite.',
- c1n:'Swing = highest minus lowest hour of the average June day. These are the thirteen countries downloaded so far, picked for their size, not a random sample: the full panel of 36 is still to come. One month per year, so this describes June, not the whole year.',
+ c1n:'Swing = highest minus lowest hour of the average June day. Every country with June readings for both years is shown ({m}); none was left out. One month per year, so this describes June, not the whole year.',
  c2k:'Chapter 2 · June 2025',c2h:'Three countries, three rhythms',
  c2p:'A wider swing does not always mean a change of direction. Net exports are drawn upwards: above the line a country sends out more than it takes in.',
  c2e:'Germany changes sides. France sends out all day. Italy takes in all day. All three have a daily rhythm.',
@@ -262,13 +263,13 @@ en:{loc:'en-GB',kick:'Carta Blanca Labs · measured data',sub:'Same continent. S
  c3p:'Each line is one June, from pale (2015) to dark (2026). Net exports upwards. The bars show the size of the swing every year.',
  c3e:'Median swing of the first three Junes against the last three: Germany {de}, Spain {es}, France {fr}.',
  c3d:'December, for contrast (2016 → 2025): {x}.',
- c3c:'What this measure is: the range of the average day. It is not the average of each day\'s own range. It can grow because daily swings got bigger, or because they became more regular by the clock. We cannot yet tell the two apart; the day-by-day data is still downloading.',
+ c3c:'What this measure is: the range of the average day. It is not the average of each day\'s own range. It can grow because daily swings got bigger, or because they became more regular by the clock. We cannot yet tell the two apart; that needs each day\'s own range, which we have not computed yet.',
  c4k:'Chapter 4 · June, hour by hour',c4h:'What else moves at the same hours',
  c4p:'Average solar output and average net exports on the same clock. The match in time is measured. It is not, by itself, proof of a cause.',
  c4c:'<span style="color:#b98600">■ Solar output, GW</span> · <span style="color:#0c4a52">■ Net exports, GW</span></p><p>Average solar output peaked at <b>{sp} GW</b> at {sh} (June 2016: {s16} GW). Net exports peaked at {nh}.',
  c4e:'In Germany the two peaks are {dde} hour apart. In Spain they are {des} hours apart.',
- mk:'Explore · the hours we have downloaded',mh:'Europe, hour by hour',
- mp:'A fixed window of {n} hours, from {a} to {b}. This prototype is not live yet: the hourly update is built but not switched on.',
+ mk:'Explore · near live',mh:'Europe, hour by hour',
+ mp:'The latest {n} hours of readings, from {a} to {b}. The page updates itself several times a day; readings arrive about two hours late.',
  p1:'Sent out by net exporters',p2:'Compared with Poland',p3:'Largest net exporter',p4:'Largest net importer',
  pol:'{p}% of its demand',
  lg1:'Country: net exporter ← → net importer (full colour from 5 GW)',lg2:'3 dots per GW crossing, moving with the flow',lg3:'Lines join country centres, not real cables. Grey: no reading.',
@@ -307,7 +308,7 @@ en:{loc:'en-GB',kick:'Carta Blanca Labs · measured data',sub:'Same continent. S
  '<b>The swing</b> is the range of the average day of a month. It gives no cause. Solar and net exports rising together is a match in time.',
  '<b>Prices</b> are not shown: day-ahead price data is not licensed for free re-use.',
  '<b>Review.</b> This version was revised after an independent critique by three other AI models; every claim they made was re-checked against the data before it was used.'],
- foot:'Data: energy-charts.info (Fraunhofer ISE), CC BY 4.0. Downloaded {t} UTC. A Carta Blanca Labs piece by Oriol Cervantes. Prototype v4.',
+ foot:'Data: energy-charts.info (Fraunhofer ISE), CC BY 4.0. Downloaded {t} UTC. A Carta Blanca Labs piece by Oriol Cervantes. Version 5.',
  gb:'Great Britain',ni:'Northern Ireland',hsep:' hour'},
 ca:{loc:'ca-ES',kick:'Carta Blanca Labs · dades mesurades',sub:'El mateix continent. La mateixa hora. Un ritme diferent.',
  tm:'MESURAT',ts:'ESCENARI',tu:'DADA INCERTA',
@@ -317,9 +318,9 @@ ca:{loc:'ca-ES',kick:'Carta Blanca Labs · dades mesurades',sub:'El mateix conti
  hnote:'Alemanya, dia mitjà de juny. Cada hora és la mitjana d\'aquella hora durant tot el mes, a partir dels fluxos físics mesurats a totes les seves fronteres. Hora local (CEST). Marcador ple: juny de 2025. Marcador buit: juny de 2016.',
  pout:'envia',pin:'rep',pbal:'en equilibri',axl:'← envia més del que rep',axr:'rep més del que envia →',
  play:'Reprodueix',pause:'Pausa',
- c1k:'Capítol 1 · tretze països, un sol rellotge',c1h:'Alemanya no està sola: l\'oscil·lació del juny s\'ha eixamplat als {m} països comparats, i més d\'1 GW en {n}',
+ c1k:'Capítol 1 · {m} països, un sol rellotge',c1h:'Alemanya no està sola: l\'oscil·lació del juny s\'ha eixamplat en {w} dels {m} països comparats, i més d\'1 GW en {n}',
  c1p:'Cada fila és un país, amb el mateix rellotge de dalt. El punt buit és el dia mitjà del juny de 2016; el ple, el de 2025. A l\'esquerra de la línia el país envia més del que rep; a la dreta, al revés.',
- c1n:'Oscil·lació = l\'hora més alta menys la més baixa del dia mitjà de juny. Són els tretze països baixats fins ara, triats per la seva mida, no una mostra a l\'atzar: falta el panell complet de 36. Un mes per any, o sigui que això descriu el juny, no tot l\'any.',
+ c1n:'Oscil·lació = l\'hora més alta menys la més baixa del dia mitjà de juny. Hi surten tots els països amb lectures de juny dels dos anys ({m}); no se n\'ha deixat cap fora. Un mes per any, o sigui que això descriu el juny, no tot l\'any.',
  c2k:'Capítol 2 · juny de 2025',c2h:'Tres països, tres ritmes',
  c2p:'Una oscil·lació més gran no sempre vol dir canviar de sentit. Les exportacions netes es dibuixen cap amunt: per sobre de la línia, el país envia més del que rep.',
  c2e:'Alemanya canvia de costat. França envia tot el dia. Itàlia rep tot el dia. Tots tres tenen un ritme diari.',
@@ -327,13 +328,13 @@ ca:{loc:'ca-ES',kick:'Carta Blanca Labs · dades mesurades',sub:'El mateix conti
  c3p:'Cada línia és un juny, de clar (2015) a fosc (2026). Exportacions netes cap amunt. Les barres mostren la mida de l\'oscil·lació de cada any.',
  c3e:'Mediana de l\'oscil·lació dels tres primers junys contra els tres últims: Alemanya {de}, Espanya {es}, França {fr}.',
  c3d:'Desembre, per contrast (2016 → 2025): {x}.',
- c3c:'Què és aquesta mesura: el recorregut del dia mitjà. No és la mitjana del recorregut de cada dia. Pot créixer perquè les oscil·lacions diàries són més grans o perquè s\'han tornat més regulars segons el rellotge. Encara no podem separar les dues coses; les dades dia a dia s\'estan baixant.',
+ c3c:'Què és aquesta mesura: el recorregut del dia mitjà. No és la mitjana del recorregut de cada dia. Pot créixer perquè les oscil·lacions diàries són més grans o perquè s\'han tornat més regulars segons el rellotge. Encara no podem separar les dues coses; cal el recorregut de cada dia, que encara no hem calculat.',
  c4k:'Capítol 4 · juny, hora a hora',c4h:'Què més es mou a les mateixes hores',
  c4p:'Producció solar mitjana i exportacions netes mitjanes en el mateix rellotge. La coincidència en el temps és mesurada. No és, per si sola, la prova d\'una causa.',
  c4c:'<span style="color:#b98600">■ Producció solar, GW</span> · <span style="color:#0c4a52">■ Exportacions netes, GW</span></p><p>La producció solar mitjana va fer el màxim de <b>{sp} GW</b> a les {sh} (juny de 2016: {s16} GW). Les exportacions netes, a les {nh}.',
  c4e:'A Alemanya els dos màxims estan separats per {dde} hora. A Espanya, per {des} hores.',
- mk:'Explora · les hores que tenim baixades',mh:'Europa, hora a hora',
- mp:'Una finestra fixa de {n} hores, del {a} al {b}. Aquest prototip encara no és en directe: l\'actualització horària està construïda però no engegada.',
+ mk:'Explora · gairebé en directe',mh:'Europa, hora a hora',
+ mp:'Les últimes {n} hores de lectures, del {a} al {b}. La pàgina s\'actualitza sola diverses vegades al dia; les lectures arriben unes dues hores tard.',
  p1:'Enviat pels exportadors nets',p2:'Comparat amb Polònia',p3:'Màxim exportador net',p4:'Màxim importador net',
  pol:'{p}% de la seva demanda',
  lg1:'País: exportador net ← → importador net (color ple a partir de 5 GW)',lg2:'3 punts per GW que creua, en el sentit del flux',lg3:'Les línies uneixen centres de països, no cables reals. Gris: sense lectura.',
@@ -372,7 +373,7 @@ ca:{loc:'ca-ES',kick:'Carta Blanca Labs · dades mesurades',sub:'El mateix conti
  '<b>L\'oscil·lació</b> és el recorregut del dia mitjà d\'un mes. No dona cap causa. Que el sol i les exportacions netes pugin alhora és una coincidència en el temps.',
  '<b>Els preus</b> no es mostren: les dades de preus del dia abans no són de reutilització lliure.',
  '<b>Revisió.</b> Aquesta versió s\'ha refet després d\'una crítica independent de tres altres models d\'IA; cada afirmació seva s\'ha tornat a comprovar amb les dades abans de fer-la servir.'],
- foot:'Dades: energy-charts.info (Fraunhofer ISE), CC BY 4.0. Baixades el {t} UTC. Una peça de Carta Blanca Labs, d\'Oriol Cervantes. Prototip v4.',
+ foot:'Dades: energy-charts.info (Fraunhofer ISE), CC BY 4.0. Baixades el {t} UTC. Una peça de Carta Blanca Labs, d\'Oriol Cervantes. Versió 5.',
  gb:'Gran Bretanya',ni:'Irlanda del Nord',hsep:' hora'},
 es:{loc:'es-ES',kick:'Carta Blanca Labs · datos medidos',sub:'El mismo continente. La misma hora. Un ritmo distinto.',
  tm:'MEDIDO',ts:'ESCENARIO',tu:'DATO INCIERTO',
@@ -382,9 +383,9 @@ es:{loc:'es-ES',kick:'Carta Blanca Labs · datos medidos',sub:'El mismo continen
  hnote:'Alemania, día medio de junio. Cada hora es la media de esa hora durante todo el mes, a partir de los flujos físicos medidos en todas sus fronteras. Hora local (CEST). Marcador lleno: junio de 2025. Marcador hueco: junio de 2016.',
  pout:'envía',pin:'recibe',pbal:'en equilibrio',axl:'← envía más de lo que recibe',axr:'recibe más de lo que envía →',
  play:'Reproducir',pause:'Pausa',
- c1k:'Capítulo 1 · trece países, un solo reloj',c1h:'Alemania no está sola: la oscilación de junio se ha ensanchado en los {m} países comparados, y más de 1 GW en {n}',
+ c1k:'Capítulo 1 · {m} países, un solo reloj',c1h:'Alemania no está sola: la oscilación de junio se ha ensanchado en {w} de los {m} países comparados, y más de 1 GW en {n}',
  c1p:'Cada fila es un país, con el mismo reloj de arriba. El punto hueco es el día medio de junio de 2016; el lleno, el de 2025. A la izquierda de la línea el país envía más de lo que recibe; a la derecha, al revés.',
- c1n:'Oscilación = la hora más alta menos la más baja del día medio de junio. Son los trece países descargados hasta ahora, elegidos por su tamaño, no una muestra al azar: falta el panel completo de 36. Un mes por año, así que esto describe junio, no todo el año.',
+ c1n:'Oscilación = la hora más alta menos la más baja del día medio de junio. Aparecen todos los países con lecturas de junio de ambos años ({m}); no se ha dejado ninguno fuera. Un mes por año, así que esto describe junio, no todo el año.',
  c2k:'Capítulo 2 · junio de 2025',c2h:'Tres países, tres ritmos',
  c2p:'Una oscilación mayor no siempre significa cambiar de sentido. Las exportaciones netas se dibujan hacia arriba: por encima de la línea, el país envía más de lo que recibe.',
  c2e:'Alemania cambia de lado. Francia envía todo el día. Italia recibe todo el día. Los tres tienen un ritmo diario.',
@@ -392,13 +393,13 @@ es:{loc:'es-ES',kick:'Carta Blanca Labs · datos medidos',sub:'El mismo continen
  c3p:'Cada línea es un junio, de claro (2015) a oscuro (2026). Exportaciones netas hacia arriba. Las barras muestran el tamaño de la oscilación de cada año.',
  c3e:'Mediana de la oscilación de los tres primeros junios frente a los tres últimos: Alemania {de}, España {es}, Francia {fr}.',
  c3d:'Diciembre, como contraste (2016 → 2025): {x}.',
- c3c:'Qué es esta medida: el recorrido del día medio. No es la media del recorrido de cada día. Puede crecer porque las oscilaciones diarias son mayores o porque se han vuelto más regulares según el reloj. Todavía no podemos separar ambas cosas; los datos día a día se están descargando.',
+ c3c:'Qué es esta medida: el recorrido del día medio. No es la media del recorrido de cada día. Puede crecer porque las oscilaciones diarias son mayores o porque se han vuelto más regulares según el reloj. Todavía no podemos separar ambas cosas; hace falta el recorrido de cada día, que aún no hemos calculado.',
  c4k:'Capítulo 4 · junio, hora a hora',c4h:'Qué más se mueve a las mismas horas',
  c4p:'Producción solar media y exportaciones netas medias en el mismo reloj. La coincidencia en el tiempo está medida. No es, por sí sola, la prueba de una causa.',
  c4c:'<span style="color:#b98600">■ Producción solar, GW</span> · <span style="color:#0c4a52">■ Exportaciones netas, GW</span></p><p>La producción solar media alcanzó su máximo de <b>{sp} GW</b> a las {sh} (junio de 2016: {s16} GW). Las exportaciones netas, a las {nh}.',
  c4e:'En Alemania los dos máximos están separados por {dde} hora. En España, por {des} horas.',
- mk:'Explora · las horas que tenemos descargadas',mh:'Europa, hora a hora',
- mp:'Una ventana fija de {n} horas, del {a} al {b}. Este prototipo todavía no es en directo: la actualización horaria está construida pero no encendida.',
+ mk:'Explora · casi en directo',mh:'Europa, hora a hora',
+ mp:'Las últimas {n} horas de lecturas, del {a} al {b}. La página se actualiza sola varias veces al día; las lecturas llegan unas dos horas tarde.',
  p1:'Enviado por los exportadores netos',p2:'Comparado con Polonia',p3:'Mayor exportador neto',p4:'Mayor importador neto',
  pol:'{p}% de su demanda',
  lg1:'País: exportador neto ← → importador neto (color pleno desde 5 GW)',lg2:'3 puntos por GW que cruza, en el sentido del flujo',lg3:'Las líneas unen centros de países, no cables reales. Gris: sin lectura.',
@@ -437,12 +438,12 @@ es:{loc:'es-ES',kick:'Carta Blanca Labs · datos medidos',sub:'El mismo continen
  '<b>La oscilación</b> es el recorrido del día medio de un mes. No da ninguna causa. Que el sol y las exportaciones netas suban a la vez es una coincidencia en el tiempo.',
  '<b>Los precios</b> no se muestran: los datos de precios del día anterior no son de reutilización libre.',
  '<b>Revisión.</b> Esta versión se rehízo tras una crítica independiente de otros tres modelos de IA; cada afirmación suya se volvió a comprobar con los datos antes de usarla.'],
- foot:'Datos: energy-charts.info (Fraunhofer ISE), CC BY 4.0. Descargados el {t} UTC. Una pieza de Carta Blanca Labs, de Oriol Cervantes. Prototipo v4.',
+ foot:'Datos: energy-charts.info (Fraunhofer ISE), CC BY 4.0. Descargados el {t} UTC. Una pieza de Carta Blanca Labs, de Oriol Cervantes. Versión 5.',
  gb:'Gran Bretaña',ni:'Irlanda del Norte',hsep:' hora'}
 };
 /* ---------- helpers ---------- */
 const $=id=>document.getElementById(id);
-let lang=(location.hash||'').slice(1);if(!T[lang]){const n=(navigator.language||'en').slice(0,2);lang=T[n]?n:'en'}
+let lang=(location.hash||'').slice(1);if(!T[lang])lang='en';
 let L=T[lang];
 const f=(s,o)=>s.replace(/\{(\w+)\}/g,(m,k)=>o[k]!==undefined?o[k]:m);
 const nf=(v,d=1)=>{const s=Number(v).toFixed(d);return lang==='en'?s:s.replace('.',',')};
@@ -624,11 +625,11 @@ const CHK=(()=>{let n=0,ok=0,w={g:0};for(const c in D.net)for(let i=0;i<N;i++){c
  const g=Math.abs(a-s);n++;if(g<=0.05)ok++;if(g>w.g)w={g,c,i}}return {n,ok,w}})();
 /* ---------- language ---------- */
 function setLang(l){lang=l;L=T[l];document.documentElement.lang=L.loc;try{DN=new Intl.DisplayNames([L.loc],{type:'region'})}catch(e){DN={of:x=>x}}
- document.querySelectorAll('[data-i]').forEach(e=>{e.innerHTML=L[e.dataset.i]});
+ document.querySelectorAll('[data-i]').forEach(e=>{e.innerHTML=f(L[e.dataset.i],{m:both.length,n:grew,w:wider})});
  document.querySelectorAll('.langs button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.lang===l));
  $('hl1').innerHTML=f(L.hl1,{a:hh(hx),b:hh(hm)});$('hl2').innerHTML=f(L.hl2,{s25:nf(rng(de25))});$('hl3').innerHTML=f(L.hl3,{s16:nf(rng(de16))});
  buildPend();buildRows();dayDots=null;buildThree();buildFans();buildSun();buildBo();
- $('c1h').textContent=f(L.c1h,{m:wider===both.length?both.length:wider+'/'+both.length,n:grew});
+ $('c1h').textContent=f(L.c1h,{w:wider,m:both.length,n:grew});
  $('mp').textContent=f(L.mp,{n:N,a:clockText(0),b:clockText(N-1)});
  $('reve').textContent=f(L.reve,{h:N,k:nRev,n:D.edges.length});
  document.querySelector('[data-i="revn"]').textContent=f(L.revn,{z:nZero,n:D.edges.length});
