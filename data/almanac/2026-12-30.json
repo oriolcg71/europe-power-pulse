@@ -1,1 +1,1 @@
-{"date":"2026-12-30","status":"MEASURED","peak_total_gw":14.6,"peak_hour_cet":"09:00","busiest_border":{"from":"de","to":"nl","gw":4.63,"hour_cet":"17:00"},"largest_swing":{"country":"de","gw":8.47},"swing_gw":{"de":8.47},"source":"energy-charts.info (Fraunhofer ISE), CC BY 4.0"}
+{"date":"2026-12-30","status":"MEASURED","peak_total_gw":16.4,"peak_hour_cet":"09:00","busiest_border":{"from":"de","to":"nl","gw":4.63,"hour_cet":"17:00"},"largest_swing":{"country":"de","gw":8.47},"swing_gw":{"de":8.47,"rs":0.53},"source":"energy-charts.info (Fraunhofer ISE), CC BY 4.0"}
