@@ -1,0 +1,1 @@
+{"date":"2026-12-31","status":"MEASURED","peak_total_gw":18.4,"peak_hour_cet":"15:00","busiest_border":{"from":"es","to":"pt","gw":4.14,"hour_cet":"15:00"},"largest_swing":{"country":"de","gw":8.84},"swing_gw":{"de":8.84,"pt":4.85},"source":"energy-charts.info (Fraunhofer ISE), CC BY 4.0"}
